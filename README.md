@@ -1,4 +1,5 @@
 # AI Tutor (JavaScript)
+This project is part of the Catrobat ecosystem and provides an Android-based JavaScript editor integrated with AI assistance. It enables users to write, execute, and debug JavaScript code within a guided learning environment.
 
 **AI Tutor (JavaScript)** is a Proof of Concept (PoC) Android application developed as part of the Google Summer of Code (GSoC) 2025 project.
 
